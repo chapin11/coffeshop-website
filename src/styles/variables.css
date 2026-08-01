@@ -1,0 +1,7 @@
+:root {
+  --font-family-base: 'Montserrat', sans-serif; /* Мы используем этот жирный шрифт */
+  --color-bg-flat: #F7D0C4;
+  --color-bg-gradient: radial-gradient(circle, #f7d0c4 0%, #ecd0c0 100%);
+  --color-text: #111111;
+  --color-gold: #D4AF37; /* Для акцентных элементов в будущем */
+}
